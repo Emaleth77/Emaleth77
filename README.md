@@ -52,8 +52,8 @@ and ionospheric physics developing machine learning for spacecraft data.
 </tr>
 </table>
 <div align="center">
-  <a href="ductlab-poster.pdf">
-    <img src="ductlab-poster-preview.png" width="700" alt="DuctLab poster, Fall Research Symposium 2026">
+  <a href="Wyckoff_Emaleth_FRS_2026_S04-18.pdf">
+    <img src="Wyckoff_Emaleth_FRS_2026_S04-18-preview.png" width="700" alt="DuctLab poster, Fall Research Symposium 2026">
   </a>
   <br>
   <sub>Fall Research Symposium 2026 poster. Click to open the full PDF.</sub>
