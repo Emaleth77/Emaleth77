@@ -5,8 +5,10 @@
 # 🌸 Hi, I'm Emaleth! 🌸
 ### ✨ Astrophysics Undergraduate · Space Physics · Aspiring Researcher ✨
 
-![ERAU](https://img.shields.io/badge/ERAU-Astronomy%20%26%20Astrophysics-ec4899?style=for-the-badge&labelColor=f9a8d4)
-![Python](https://img.shields.io/badge/Python-pink?style=for-the-badge&logo=python&logoColor=white&color=f472b6)
+![Astronomy & Astrophysics](https://img.shields.io/badge/Astronomy%20%26%20Astrophysics-ec4899?style=for-the-badge&labelColor=f9a8d4)
+![Space Physics](https://img.shields.io/badge/Space%20Physics-f472b6?style=for-the-badge&labelColor=fbcfe8)
+![ERAU](https://img.shields.io/badge/ERAU-Embry--Riddle-ec4899?style=for-the-badge&labelColor=f9a8d4)
+
 
 </div>
 
@@ -51,7 +53,7 @@ through very large telescopes 🔭
 
 <table>
 <tr>
-<td width="110" align="center"><h1>⚡</h1></td>
+<td width="110" align="center"><h1></h1></td>
 <td>
   <h3>Project BoTTLE: Muon Flux and Lightning</h3>
   <p>Contributed to the theoretical framework of a NASA FSGC and ERAU IGNITE funded
