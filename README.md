@@ -47,7 +47,7 @@ and ionospheric physics developing machine learning for spacecraft data.
   </p>
   <a href="https://sanejad.github.io/DuctLab-Overview/">Explore the project →</a>
 &nbsp;·&nbsp;
-<a href="ductlab-poster.pdf">View my poster (PDF) →</a>
+<a href="Wyckoff_Emaleth_FRS_2026_S04-18.pdf">View my poster (PDF) →</a>
 </td>
 </tr>
 </table>
