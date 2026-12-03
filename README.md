@@ -39,7 +39,7 @@ and ionospheric physics developing machine learning for spacecraft data.
 <td>
   <h3>DuctLab: Magnetic Duct Detection with Machine Learning</h3>
   <p>I develop, optimize, and document supervised ML models that detect magnetic
-  ducts in NASA MMS data, working with Dr. Salman Nejad and Dr. Anatoly Streltsov 💫</p>
+  ducts in NASA MMS data, working with Dr. Salman Nejad and Dr. Anatoly Streltsov </p>
   <p>
     <img src="https://img.shields.io/badge/status-active%20research-ec4899?labelColor=fbcfe8">
     <img src="https://img.shields.io/badge/data-NASA%20MMS-f472b6?labelColor=fbcfe8">
@@ -66,7 +66,7 @@ and ionospheric physics developing machine learning for spacecraft data.
 <td>
   <h3>Project BoTTLE: Muon Flux and Lightning</h3>
   <p>Contributed to the theoretical framework of a NASA FSGC and ERAU IGNITE funded
-  study of how cosmic-ray muon flux relates to lightning development 🌩️</p>
+  study of how cosmic-ray muon flux relates to lightning development </p>
   <p>
     <img src="https://img.shields.io/badge/status-poster%20presented-ec4899?labelColor=fbcfe8">
     <img src="https://img.shields.io/badge/domain-atmospheric%20physics-f472b6?labelColor=fbcfe8">
@@ -77,8 +77,8 @@ and ionospheric physics developing machine learning for spacecraft data.
 </table>
 
 ## ✨ More things I've worked on
-- 🛰️ **HAARP PARS 2026:** designed an active-heating experiment to study polar mesospheric summer echoes
-- 🔭 **Interferometry GUI:** Python/tkinter planning tool for teaching stellar interferometry
+-  **HAARP PARS 2026:** designed an active-heating experiment to study polar mesospheric summer echoes
+-  **Interferometry GUI:** Python/tkinter planning tool for teaching stellar interferometry
 
 
 <div align="center">
