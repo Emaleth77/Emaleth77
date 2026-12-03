@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=f9a8d4&height=120&section=header" width="100%" alt="">
 
-# 🌸 Hi, I'm Emaleth! 🌸
+#  Hi, I'm Emaleth! 
 ### ✨ Astronomy & Astrophysics · Space Physics · Aspiring Researcher ✨
 
 ![Astronomy & Astrophysics](https://img.shields.io/badge/Astronomy%20%26%20Astrophysics-ec4899?style=for-the-badge&labelColor=f9a8d4)
@@ -21,7 +21,7 @@ and ionospheric physics developing machine learning for spacecraft data.
 - Machine learning for spacecraft data
 - Active ionospheric experiments
 
-## 💻 Tools
+## ✨ Tools
 ![Python](https://img.shields.io/badge/-Python-f472b6?style=flat-square&logo=python&logoColor=white)
 ![NumPy](https://img.shields.io/badge/-NumPy-f9a8d4?style=flat-square&logo=numpy&logoColor=white)
 ![Pandas](https://img.shields.io/badge/-Pandas-ec4899?style=flat-square&logo=pandas&logoColor=white)
