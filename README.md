@@ -17,9 +17,9 @@ with minors in Applied Mathematics and Russian Studies. I am currently working o
 and ionospheric physics developing machine learning for spacecraft data.
 
 ## ✨ Research interests
-- 🌌 Wave–plasma interactions in near-Earth space
-- 🤖 Machine learning for spacecraft data
-- 📡 Active ionospheric experiments
+- Wave–plasma interactions in near-Earth space
+- Machine learning for spacecraft data
+- Active ionospheric experiments
 
 ## 💻 Tools
 ![Python](https://img.shields.io/badge/-Python-f472b6?style=flat-square&logo=python&logoColor=white)
